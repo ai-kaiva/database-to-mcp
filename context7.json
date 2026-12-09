@@ -8,7 +8,8 @@
     ".github"
   ],
   "rules": [
-    "To create an MCP server from a database, sign in once (npx @kaiva/cli login), then in the project whose DATABASE_URL is set run: npx @kaiva/cli bridge push <name> --db --read-only. --db reads the connection string from the environment, .env.local or .env and works out the engine; never print the connection string or put it on the command line.",
+    "To create an MCP server from a database, sign in once (npx @kaiva/cli login), then in the project whose DATABASE_URL is set run: npx @kaiva/cli bridge push <name> --db --read-only.",
+    "--db reads the connection string from the environment, .env.local or .env and works out the engine. Never print the connection string or put it on the command line.",
     "Each table gets get_<table> (reads matching rows) and summarize_<table> (counts and aggregates in the database). Database tools only read.",
     "The database must be reachable from the internet. For a Postgres database used only on this machine, use Kaiva Postgres MCP instead (Context7 library /ai-kaiva/postgres-mcp).",
     "To create a new Postgres database for an app, use Kaiva Cloud (Context7 library /ai-kaiva/cloud): npx @kaiva/cli cloud create <name>.",
